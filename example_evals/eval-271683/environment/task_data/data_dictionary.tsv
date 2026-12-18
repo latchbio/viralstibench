@@ -1,0 +1,381 @@
+variable	label_es_as_deposited	label_en	value_labels
+AAR1	Fecha en la que se hace PRIMERA rectoscopia de inclusión en el estudio	Date on which the FIRST rectoscopy of inclusion in the study is done	
+FechaUltimaAAR	Fecha de la útlima rectoscopia	Date of the last rectoscopy	
+AIN2PrimeraAAR	Paciente con HSIL o Cancer de ano, Lesión mayor o igual a AIN2 en primera AAR	Patient with HSIL or anal cancer, lesion greater than or equal to AIN2 at first HRA	0 = no; 1 = yes
+PrimeraAARanormal	Rectoscopia Primera patologica	First rectoscopy pathological	0 = No; 1 = Yes
+PROGRESAAARnoralAHSIL	Progresion de anoscopia normal a HSIL en el seguimiento	Progression from normal anoscopy to HSIL during follow-up	0 = no; 1 = yes
+ProgresionAIN1aHSIL	Paciente en AIN I que progresan a HSIL en el seguimiento	Patient with AIN I who progress to HSIL during follow-up	0 = no; 1 = yes
+AAR2010	Se hace AAR EN 2010, se  diagnostica si/no de UN HSIL O CANCER DE ANO	HRA done IN 2010, diagnosed yes/no of AN HSIL OR ANAL CANCER	0 = no; 1 = yes
+AAR2011	Se hace AAR EN  2011, se diganostica si/no de UN HSIL O CANCER DE ANO	HRA done IN 2011, diagnosed yes/no of AN HSIL OR ANAL CANCER	0 = NO; 1 = YES
+AAR2012	Se hace AAR ENAAR EN 2012, se diagnostica Si/no de UN HSIL O CANCER DE ANO	HRA done IN 2012, diagnosed Yes/no of AN HSIL OR ANAL CANCER	0 = NO; 1 = YES
+AAR2013	Se hace AAR ENAAR EN 2013, se diagnostica Si/no HSIL O CANCER DE ANO	HRA done IN 2013, diagnosed Yes/no HSIL OR ANAL CANCER	0 = NO; 1 = YES
+AAR2014	Se hace AAR ENAAR EN  2014, se diagnosticas Si/no de HSIL O CANCER DE ANO	HRA done IN 2014, diagnosed Yes/no of HSIL OR ANAL CANCER	0 = no; 1 = yes
+AAR2015	Se hace AAR EN ANOsCoPIAS, se diagnosticas Si/no de HSIL O CANCER DE ANO	HRA done IN ANOSCOPIES, diagnosed Yes/no of HSIL OR ANAL CANCER	0 = no; 1 = yes
+AAR2016	Se hace AAR ENAAR  2016 , se diagnosticas Si/no de HSIL O CACNER DE ANO	HRA done IN 2016, diagnosed Yes/no of HSIL OR ANAL CANCER	0 = no; 1 = yes
+AAR2017	ANSOCOPIA EN 2017 y se diagnostica de HSIl y/o cancer de ano	ANOSCOPY IN 2017 and HSIL and/or anal cancer is diagnosed	0 = NO; 1 = YES
+AAR2018	ANSOCOPIA EN 2018 y se diagnostica de HSIl y/o cancer de ano	ANOSCOPY IN 2018 and HSIL and/or anal cancer is diagnosed	0 = NO; 1 = YES
+Edad	edad	age	
+Edadmenor30	edad menor de 30	age under 30	0 = no; 1 = yes
+Edad30a50	edad entre 30 y 50 años	age between 30 and 50 years	0 = no; 1 = yes
+Edadmayor50	edad mayor de 50 años	age over 50 years	0 = no; 1 = yes
+Condilomas	Antecedentes de condilomas	History of condylomas	0 = NO; 1 = YES
+CondilomasAnsocpia	condilomas al hacer anoscopia	condylomas when doing anoscopy	0 = NO; 1 = YES
+Parejastotal	N parejas totales al empezar el estudio	N total partners at the start of the study	
+Ptotalmenosde10	Parejas total menos de 10	Total partners fewer than 10	0 = NO; 1 = YES
+Ptotalde10a49	Parejas total entre 10 y 49	Total partners between 10 and 49	0 = NO; 1 = YES
+Ptotalde50a99	Parejas total entre 50 y 99	Total partners between 50 and 99	0 = NO; 1 = YES
+Ptotalde100a149	Parejas total entre 100 y 149	Total partners between 100 and 149	0 = NO; 1 = YES
+Ptotalde150a199	Parejas total entre 150 y 199	Total partners between 150 and 199	0 = NO; 1 = YES
+Ptotalde200a299	Parejas total entre 200 y 299	Total partners between 200 and 299	0 = NO; 1 = YES
+Ptotalde300a399	Parejas total entre 300 y 399	Total partners between 300 and 399	0 = NO; 1 = YES
+Ptotalde400a499	Parejas total entre 400 y 499	Total partners between 400 and 499	0 = NO; 1 = YES
+Ptotalde500a599	Parejas total entre 500 y 599	Total partners between 500 and 599	0 = NO; 1 = YES
+Ptotalde600a699	Parejas total entre 600 y 699	Total partners between 600 and 699	0 = NO; 1 = YES
+Ptotalde700a799	Parejas total entre 700 y 799	Total partners between 700 and 799	0 = NO; 1 = YES
+Ptotalde800a899	Parejas total entre 800 y 899	Total partners between 800 and 899	0 = NO; 1 = YES
+Ptotalde900a999	Parejas total entre 900 y 999	Total partners between 900 and 999	0 = NO; 1 = YES
+Ptotalde1000a1499	Parejas total entre 1000 y 1499	Total partners between 1000 and 1499	0 = NO; 1 = YES
+Ptotalde1500a1999	Parejas total entre 1500 y 1999	Total partners between 1500 and 1999	0 = NO; 1 = YES
+Ptotalde2000a2499	Parejas total entre 2000 y 2499	Total partners between 2000 and 2499	0 = NO; 1 = YES
+Ptotalde2500a2999	Parejas total entre 2500 y 2999	Total partners between 2500 and 2999	0 = NO; 1 = YES
+Ptotalde3000a2499	Parejas total entre 3000 y 3499	Total partners between 3000 and 3499	0 = NO; 1 = YES
+Ptotalde3500a3999	Parejas total entre 3500 y 3999	Total partners between 3500 and 3999	0 = NO; 1 = YES
+Ptotaligualomasde4000	Parejas total igual o más de 4000	Total partners equal to or more than 4000	0 = NO; 1 = YES
+Parejas12meses	N parejas 12 meses previos a la anoscopia	N partners 12 months before the anoscopy	
+CondonSexAnal	Si utliza o no el condon para el sexo anal, tanto de recpetor como insertivo	Whether or not he uses a condom for anal sex, both receptive and insertive	0 = no; 1 = yes
+CondonSexAnalCuantitativo	Porcentaje de uso de preservativo	Percentage of condom use	
+SEXANAL			0 = NO; 1 = YES
+EdadIniciodeRelacionesSexuales	Edad al inicio de las relaciones sexuales	Age at start of sexual relations	
+RELSEX12M	RELACIONES SEX EN EL útlimo año-12meses	SEXUAL RELATIONS IN THE last year-12 months	0 = NO; 1 = YES
+Trabajo	Tabaja	Works	0 = no; 1 = yes
+Estudios	Nivel de estudios	Education level	0 = no schooling; 1 = primary; 2 = secondary/vocational; 3 = university
+Jubilado	Jubilado	Retired	0 = no; 1 = yes
+Nacionalidad	Nacionalidad	Nationality	0 = European; 1 = Central/South American; 2 = North American; 3 = African; 4 = Asian; 5 = Australian
+Contagio	Via contagio	Route of infection	0 = homosexual/bisexual; 1 = heterosexual; 2 = PWID; 3 = unknown
+MesesDxVIH	Meses desde dx VIH	Months since HIV dx	
+EdadDx	Edad dx VIH	Age at HIV dx	
+CDC	Estadio	Stage	0 = A1; 1 = A2; 2 = A3; 3 = B1; 4 = B2; 5 = B3; 6 = C1; 7 = C2; 8 = C3; 9 = unknown
+SIDA	Estadio SIDA	AIDS stage	0 = NO; 1 = YES
+NADIR	NADIR	NADIR	
+CD4menorde200NADIR	CD4 < 200 NADIR	CD4 < 200 NADIR	0 = no; 1 = yes
+CD4entre200y500NADIR	CD4 entre 200 500 NADIR	CD4 between 200 500 NADIR	0 = NO; 1 = yes
+CD4mayor500NADIR	CD4 >500 NADIR	CD4 >500 NADIR	0 = NO; 1 = yes
+CD4DxVIH	CD4 al dx de VIH	CD4 at HIV dx	
+CD8DxVIH	CD8 al dx de VIH	CD8 at HIV dx	
+CVDxVIH	CV al dx de VIH	VL at HIV dx	
+Tabaco	Tabaco	Tobacco	0 = no; 1 = yes
+TabacoPQAño	Tabaco en paquete añ	Tobacco in pack-years	
+Alcohol	Alcohol medido en UBE/semana	Alcohol measured in standard drink units/week	
+BEBEALCOHOL	TOMA ALCOHOL	DRINKS ALCOHOL	0 = NO; 1 = YES
+ADVP			0 = no; 1 = yes
+ExADVP			0 = NO; 1 = YES
+VHC	Hepatopatía crónica por VHC	Chronic liver disease due to HCV	0 = NO; 1 = YES
+VHB	Hepatopatía crónica por VHB	Chronic liver disease due to HBV	0 = NO; 1 = YES
+LUES			0 = NO; 1 = YES
+ETS	Otras ETS	Other STIs	0 = NO; 1 = YES
+PPD	Mantoux	Mantoux	0 = NO; 1 = YES
+Comorbilidad	Comorbilidad	Comorbidity	0 = NO; 1 = YES
+INDICEDECHARLSON			
+TARGA	AP de toma de TAR	History of taking ART	0 = no; 1 = yes
+LineaTAR	Línea de TAR en número	ART line in number	
+TiempoTARGAhastaanoscopia	Tiempo en meses de TARGA hasta la primera anoscopia	Time in months of HAART up to the first anoscopy	
+AdherenciaTARinicio	Porcentaje de adherencia al TAR al inicio	Percentage of ART adherence at the start	
+CambioTAR	Modificacion de TAR	ART modification	0 = no; 1 = yes
+TipoCambioTAR	ARV por el que se modifica	ARV for which it is changed	0 = NON-ANALOGUE FOR PI; 1 = PI FOR NON-ANALOGUE; 2 = NON-ANALOGUE FOR INI; 3 = SIMPLIFICATION MONOTHERAPY; 4 = PI for INI
+ITIAN			0 = NO; 1 = YES
+ITINAN			0 = NO; 1 = YES
+IP			0 = NO; 1 = YES
+II	Inhibidores de la Integrasa	Integrase inhibitors	0 = no; 1 = yes
+AbandonoTAR	Abandona TAR	Abandons ART	0 = NO; 1 = YES
+MotivoabandonoTAR	Motivo de abandono del TAR	Reason for abandoning ART	0 = ADVERSE EFFECTS; 1 = OTHER
+Fracasovirológico	Fracaso virológico	Virological failure	0 = NO; 1 = YES
+OtroFcos	Otros fcos	Other drugs	0 = NO; 1 = YES
+TtoVHC	Recibe tto para VHC	Receives treatment for HCV	0 = NO; 1 = YES
+TtoTBC	Recibe tto para TBC	Receives treatment for TB	0 = NO; 1 = YES
+Metadona	Toma metadona	Takes methadone	0 = NO; 1 = YES
+Citonormal	Citologia normal en determinación que coincide con anoscopia	Normal cytology in the test coinciding with anoscopy	0 = no; 1 = yes
+CitoNormalyVPHnegativo	Citología normal y no genotipos en determinación con coincide con anoscopia	Normal cytology and no genotypes in the test coinciding with anoscopy	0 = no; 1 = yes
+CitoNormalyVPHAR	Citología normal y genotipo de AR en determinación que coincide con anoscopia	Normal cytology and HR genotype in the test coinciding with anoscopy	0 = no; 1 = yes
+Displasia	Displasia en determinación que coincide con anoscopia	Dysplasia in the test coinciding with anoscopy	0 = no; 1 = yes
+DisplasiayVPHAR	Displasia en la citología y genotipo AR en determinación que coincide con anoscopia	Dysplasia on cytology and HR genotype in the test coinciding with anoscopy	0 = no; 1 = yes
+CitoDisplasiayoVPHARpositivo	Displasia y/o genotipo AR en determinación que coincide con anoscopia	Dysplasia and/or HR genotype in the test coinciding with anoscopy	0 = no; 1 = yes
+ASCUS	ASCUS en cito previa anoscopia	ASCUS on cytology before anoscopy	0 = no; 1 = yes
+LSIL	LSIL en cito previo anoscopia	LSIL on cytology before anoscopy	0 = no; 1 = yes
+HSIL	HSIL previo a anoscopia	HSIL before anoscopy	0 = NO; 1 = YES
+Carcinomainsitu	Carcinoma in situ en cito previa ansocopia	Carcinoma in situ on cytology before anoscopy	0 = NO; 1 = YES
+Carcinomaextramucoso	Carcinoma extramucoso en cito previo a anoscopia	Extramucosal carcinoma on cytology before anoscopy	0 = NO; 1 = YES
+VPHbRanos	VPH-Br cercano a la anoscopia	LR-HPV close to the anoscopy	0 = no; 1 = yes
+VPHaRanoscopia	VPH-AR cercano a la ansocopia	HR-HPV close to the anoscopy	0 = no; 1 = yes
+VPHmixto	VPH-mixto cercano a la anoscopia	Mixed HPV close to the anoscopy	0 = no; 1 = yes
+NVPHbR	Numero de VPH-BR	Number of LR-HPV	
+NVPHaR	Numero de VPH-AR	Number of HR-HPV	
+RamaA9	Rama A9 VPH 18, 39, 45, 59, 68	Branch A9 HPV 18, 39, 45, 59, 68	0 = NO; 1 = YES
+RamaA7	Rama A 7 16,31,33,35,52,58,67	Branch A7 16,31,33,35,52,58,67	0 = NO; 1 = YES
+RamasA7yA9	VPH oncogénicos simulténea Rama A7y Rama A9	Oncogenic HPV simultaneous Branch A7 and Branch A9	0 = no; 1 = yes
+VPH6anoscopia			0 = NO; 1 = YES
+VPH11anoscopia			0 = NO; 1 = YES
+VPH12anoscopia			0 = NO; 1 = YES
+VPH16anoscopia			0 = NO; 1 = YES
+VPH16y51			0 = NO; 1 = YES
+VPH16y42simultaneos			0 = NO; 1 = YES
+VPH18anoscopia			0 = NO; 1 = YES
+VPH16yVPH18conjunto	VPH 16 y VPH 18 simultaneamente	HPV 16 and HPV 18 simultaneously	0 = no; 1 = yes
+VPH26anoscopia			0 = NO; 1 = YES
+VPH31anoscopia			0 = NO; 1 = YES
+VPH33anoscopia			0 = NO; 1 = YES
+VPH35anoscopia			0 = NO; 1 = YES
+VPH39anoscopia			0 = NO; 1 = YES
+vph40basal			0 = no; 1 = yes
+VPH42anoscopia			0 = NO; 1 = YES
+VPH43BASAL			0 = NO; 1 = YES
+VPH45anoscopia			0 = NO; 1 = YES
+VPH48anoscopia			0 = NO; 1 = YES
+VPH51anoscopia			0 = NO; 1 = YES
+VPH52anoscopia			0 = NO; 1 = YES
+VPH53anoscopia			0 = NO; 1 = YES
+VPH16y53simultaneo			0 = no; 1 = yes
+VPH54anoscopia			0 = NO; 1 = YES
+VPH55anoscopia			0 = NO; 1 = YES
+VPH56anoscopia			0 = NO; 1 = YES
+VPH58anoscopia			0 = NO; 1 = YES
+VPH59anoscopia			0 = NO; 1 = YES
+VPH61anoscopia			0 = NO; 1 = YES
+VPH61conVPHAr	VPH 61 con VPH ocnogénico	HPV 61 with oncogenic HPV	0 = no; 1 = yes
+VPH16y61simultaneos			0 = no; 1 = yes
+LAGMPRIMERAyVPH61	LAGMprimera anoscopia y VPH61	HSIL first anoscopy and HPV61	0 = no; 1 = yes
+VPH62anoscopia			0 = NO; 1 = YES
+VPH64anoscopia			0 = NO; 1 = YES
+VPH66anoscopia			0 = NO; 1 = YES
+VPH68anoscopia			0 = NO; 1 = YES
+VPH16y68			0 = NO; 1 = YES
+VPH69anoscopia			0 = NO; 1 = YES
+VPH70anoscopia			0 = NO; 1 = YES
+VPH71anoscopia			0 = NO; 1 = YES
+VPH72anoscopia			0 = NO; 1 = YES
+VPH73anoscopia			0 = NO; 1 = YES
+VPH81anoscopia			0 = NO; 1 = YES
+VPH82anoscopia			0 = NO; 1 = YES
+VPH83anoscopia			0 = NO; 1 = YES
+VPH84anoscopia			0 = NO; 1 = YES
+VPH89			0 = NO; 1 = YES
+VPH6108ansocopia			0 = NO; 1 = YES
+FECHAAAR1	Fecha en la que se hace PRIMERA rectoscopia de inclusion en el estudio	Date on which the FIRST rectoscopy of inclusion in the study is done	
+CD4anoscopia	CD4 en primera anoscopia	CD4 at first anoscopy	
+CD8anoscopia	CD8 en primera anoscopia	CD8 at first anoscopy	
+COCIENTECD4CD8	COCIENTE CD4/CD8 basal	Baseline CD4/CD8 RATIO	
+CVanoscopia	CV en primera anoscopia	VL at first anoscopy	
+CvindetectablePrimeraanoscopia	Cv indetectable en primera ansocopia	Undetectable VL at first anoscopy	0 = no; 1 = yes
+Cuadrantesafectos	Cuadrantes afectados	Quadrants affected	
+AAR1PATOLOGICA	Rectoscopia Primera patologica	First rectoscopy pathological	0 = No; 1 = Yes
+AAR1LSIL	Paciente diagnosticado de AIN1 solo sin otra lesion en la Primera rectoscopia	Patient diagnosed with AIN1 only, with no other lesion, at the First rectoscopy	0 = no; 1 = yes
+AAR1HSIL	Paciente con HSIL en primera AAR	Patient with HSIL at first HRA	0 = no; 1 = yes
+Caextramucoso	El paciente tiene carcionma extramucoso en Primera rectoscopia	The patient has extramucosal carcinoma at First rectoscopy	0 = NO; 1 = YES
+HSILoCacenrano1	Paciente con HSIL o Cancer de ano, Lesion mayor o igual a AIN2 en primera AAR	Patient with HSIL or anal cancer, lesion greater than or equal to AIN2 at first HRA	0 = no; 1 = yes
+FaseDxHSILoCa	Dx de AIN II, III, carcinoma	Dx of AIN II, III, carcinoma	0 = no; 1 = yes
+EdadDxHSILyCarcinoma			
+AñoDx2010	Dx de AIN, II, III o carcinoma en 2010	Dx of AIN, II, III or carcinoma in 2010	0 = no; 1 = yes
+AñoDx2011	Dx de AIN II, III o carcinoma en 2011	Dx of AIN II, III or carcinoma in 2011	0 = NO; 1 = YES
+AñoDx2012	Dx de AIN II, III o carcinoma en 2012	Dx of AIN II, III or carcinoma in 2012	0 = NO; 1 = YES
+AñoDx2013	Dx de AIN II, III o carcinoma en 2013	Dx of AIN II, III or carcinoma in 2013	0 = NO; 1 = YES
+AñoDx2014	Dx de AIN II, III o carcinoma en 2014	Dx of AIN II, III or carcinoma in 2014	0 = no; 1 = yes
+AñoDx2015	Dx de AIN II, III o carcionoma en 2015	Dx of AIN II, III or carcinoma in 2015	0 = no; 1 = yes
+AñoDx2016	Dx de AIN II, III o carcionoma en 2016	Dx of AIN II, III or carcinoma in 2016	0 = no; 1 = yes
+AñoDx2017	Dx de AIN II, III o carcinoma en 2017	Dx of AIN II, III or carcinoma in 2017	0 = no; 1 = yes
+AñoDx2018	Dx de AIN II, III o carcinoma en 2018	Dx of AIN II, III or carcinoma in 2018	0 = no; 1 = yes
+NParejas12mesesDx	Contactos sexuales 12 últimos meses antes del Dx de AIN o carcinoma	Sexual contacts in the last 12 months before the Dx of AIN or carcinoma	
+PreservativoanoscopiaDx	Porcentaje de uso de preservativo	Percentage of condom use	
+CD4Dx	CD4 anoscopia diagnositca LAGM y/o Carcinoma	CD4 diagnostic anoscopy HSIL and/or Carcinoma	
+CD8Dx	CD8 anoscopia diagnóstica LAGM y/o Carcinoma	CD8 diagnostic anoscopy HSIL and/or Carcinoma	
+CocienteCD4CD8Dx	Cociente CD4/CD8 al dx de LAGM y/o Carcinoma	CD4/CD8 ratio at dx of HSIL and/or Carcinoma	
+CVDx	CV ansocopia diganóstica de lAGM y/o carcinoma	VL diagnostic anoscopy of HSIL and/or carcinoma	
+TomaTARDx	TAR ansocopia diganósstica de lAGM y/o carcinoma	ART diagnostic anoscopy of HSIL and/or carcinoma	0 = no; 1 = yes
+MesesTARdx	Meses toma TAR hasta última anoscopia de diagnóstico de HSIL o cancer de ano	Months taking ART up to the last anoscopy of diagnosis of HSIL or anal cancer	
+AdherenciaTARdx	Porcentaje de adherencia al TAR ansocopia diganostica de lAGM y/o carcinoma	Percentage of ART adherence diagnostic anoscopy of HSIL and/or carcinoma	
+ITIANDx	Análogos hasta la ansocopia diganostica de lAGM y/o carcinoma	Analogues up to the diagnostic anoscopy of HSIL and/or carcinoma	
+ITINANDx	No análogos hasta ansocopia diganostica de lAGM y/o carcinoma	Non-analogues up to the diagnostic anoscopy of HSIL and/or carcinoma	
+IPDx	IPs hasta ansocopia diganostica de lAGM y/o carcinoma	PIs up to the diagnostic anoscopy of HSIL and/or carcinoma	
+TARmonoterapiaDx	TAR con monoterapia ansocopia diganostica de lAGM y/o carcinoma	ART with monotherapy diagnostic anoscopy of HSIL and/or carcinoma	
+FracasovirológicoDx	Fracaso virológico ansocopia diganostica de lAGM y/o carcinoma	Virological failure diagnostic anoscopy of HSIL and/or carcinoma	0 = no; 1 = yes
+PCRpositivaDx	PCR VPH positiva ansocopia diganostica de lAGM y/o carcinoma	Positive HPV PCR diagnostic anoscopy of HSIL and/or carcinoma	0 = NO; 1 = YES; 2 = SAMPLE MISSING
+TiempoVPHoncoDx	Tiempo en meses que presiste VPH oncogenico hasta ansocopia diganostica de lAGM y/o carcinoma	Time in months that oncogenic HPV persists up to the diagnostic anoscopy of HSIL and/or carcinoma	
+TiempoVPHnooncogenicoDx	Tiempo en meses que permance el VPH no oncogenico hasta ansocopia diganostica de lAGM y/o carcinoma	Time in months that non-oncogenic HPV persists up to the diagnostic anoscopy of HSIL and/or carcinoma	
+TiempoVPHmixto	Tiempo en meses que permance VPH onco y no oncogenicos hasta ansocopia diganostica de lAGM y/o carcinoma	Time in months that oncogenic and non-oncogenic HPV persist up to the diagnostic anoscopy of HSIL and/or carcinoma	
+SerotipobajogradoDx	Existencia de serotipo de bajo grado cercano hasta ansocopia diganostica de lAGM y/o carcinoma	Presence of a low-grade serotype close to the diagnostic anoscopy of HSIL and/or carcinoma	0 = NO; 1 = YES; 2 = SAMPLE MISSING
+SerotipoaltogradoDx	Existencia de serotipo de alto grado cercano hasta ansocopia diganostica de lAGM y/o carcinoma	Presence of a high-grade serotype close to the diagnostic anoscopy of HSIL and/or carcinoma	0 = NO; 1 = YES; 2 = SAMPLE MISSING
+SerotipoaltoybajogradoDx	Existencia de serotipo de alto y bajo grado hasta ansocopia diganostica de lAGM y/o carcinoma	Presence of high- and low-grade serotype up to the diagnostic anoscopy of HSIL and/or carcinoma	0 = NO; 1 = YES; 2 = SAMPLE MISSING
+NSerotipobajogradoDx	N VPH-BR hasta ansocopia diganostica de lAGM y/o carcinoma	N LR-HPV up to the diagnostic anoscopy of HSIL and/or carcinoma	
+NSerotipoaltogradoDx	N de serotipos de alto grado cercano hasta ansocopia diganostica de lAGM y/o carcinoma	N of high-grade serotypes close to the diagnostic anoscopy of HSIL and/or carcinoma	
+NserotipostotalDx	N de serotipos en total cecano hasta ansocopia diganostica de lAGM y/o carcinoma	N of serotypes in total close to the diagnostic anoscopy of HSIL and/or carcinoma	
+Serotipo6Dx	VPH serotipo 6 cercano hasta ansocopia diganostica de lAGM y/o carcinoma	HPV serotype 6 close to the diagnostic anoscopy of HSIL and/or carcinoma	0 = no; 1 = yes
+Serotipo11Dx			0 = no; 1 = yes
+Serotipo12Dx			0 = no; 1 = yes
+Serotipo16Dx			0 = no; 1 = yes
+Serotipo18Dx			0 = no; 1 = yes
+Serotipo26Dx			0 = no; 1 = yes
+Serotipo31Dx			0 = no; 1 = yes
+Serotipo33Dx			0 = no; 1 = yes
+Serotipo35Dx			0 = no; 1 = yes
+Serotipo39Dx			0 = no; 1 = yes
+Serotipo42Dx			0 = no; 1 = yes
+Serotipo45Dx			0 = no; 1 = yes
+Serotipo48Dx			0 = no; 1 = yes
+Serotipo51Dx			0 = no; 1 = yes
+Serotipo52Dx			0 = no; 1 = yes
+Serotipo53Dx			0 = no; 1 = yes
+Serotipo54Dx			0 = no; 1 = yes
+Serotipo55Dx			0 = no; 1 = yes
+Serotipo56Dx			0 = no; 1 = yes
+Serotipo58Dx			0 = no; 1 = yes
+Serotipo59Dx			0 = no; 1 = yes
+Serotipo61Dx			0 = no; 1 = yes
+Serotipo62Dx			0 = no; 1 = yes
+Serotipo64Dx			0 = no; 1 = yes
+Serotipo66Dx			0 = no; 1 = yes
+Serotipo67Dx			0 = no; 1 = yes
+Serotipo68Dx			0 = no; 1 = yes
+Serotipo69Dx			0 = no; 1 = yes
+Serotipo70Dx			0 = no; 1 = yes
+Serotipo71Dx			0 = no; 1 = yes
+Serotipo72Dx			0 = no; 1 = yes
+Serotipo73Dx			0 = no; 1 = yes
+Serotipo81Dx			0 = no; 1 = yes
+Serotipo82Dx			0 = no; 1 = yes
+Serotipo83Dx			0 = no; 1 = yes
+Serotipo84Dx			0 = no; 1 = yes
+SerotipoCP6108Dx			0 = no; 1 = yes
+CitoDxNormal	Citología al Dx de AIN II, III o CIS normal	Cytology at Dx of AIN II, III or CIS normal	0 = No; 1 = Yes
+CitoDxASCUS	Citología al Dx de AIN II, III o CIS ASCUS	Cytology at Dx of AIN II, III or CIS ASCUS	0 = No; 1 = Yes
+CitoDxASCH	Citología al Dx de AIN II, III o CIS ASCH	Cytology at Dx of AIN II, III or CIS ASC-H	0 = no; 1 = yes
+CitoDxLSIL	Citología al Dx de AIN II, III o CIS LSIL	Cytology at Dx of AIN II, III or CIS LSIL	0 = No; 1 = Yes
+CitoDxHSIL	Citología al Dx de AIN II, III o CIS HSIL	Cytology at Dx of AIN II, III or CIS HSIL	0 = No; 1 = Yes
+P16alDxpositivo	P16 al dx de AIN II, III o CIS positivo si o no	P16 at dx of AIN II, III or CIS positive yes or no	0 = No; 1 = Yes
+Fecha1AnoscopiaHSILCIS	Fecha primera anoscopia con HSIL o CIS	Date of first anoscopy with HSIL or CIS	0 = No; 1 = Yes
+FechaUltimarectoscopia	Fecha de la última rectoscopia	Date of the last rectoscopy	
+Normalúltimaanoscopia			0 = no; 1 = yes
+AIN1últimaAnoscopia	AIN1 última ANOSCOPIA	AIN1 at last ANOSCOPY	0 = no; 1 = yes
+CarcinomainvasivoUltimaanoscopia	CARCINOMA INVASIVO ÚLTIMA ANOSCOPIA	INVASIVE CARCINOMA LAST ANOSCOPY	0 = no; 1 = yes
+LAGMúltimaAnoscopia	LESION última anoscopia (HSIL)	LESION last anoscopy (HSIL)	0 = no; 1 = yes
+Progresión	Paciente que progresa	Patient who progresses	0 = no; 1 = yes
+ProgesionNormalPatologica	Pacientes que progresan de rectoscopia normal a tener AIN y/o Carcinoma en el seguimiento	Patients who progress from normal rectoscopy to having AIN and/or Carcinoma during follow-up	0 = no; 1 = yes
+ProgesionNormalHSILcortefinal	Progresion de anoscopia normal a HSIL en el seguimiento	Progression from normal anoscopy to HSIL during follow-up	0 = no; 1 = yes
+PacienteProgresaNormalaCarncerInvasivo			0 = no; 1 = yes
+ProgresióndeAINIaHSIL	Paciente en AIN I que progresan a HSIL en el seguimiento	Patient with AIN I who progress to HSIL during follow-up	0 = no; 1 = yes
+LesionesHSILprogresanAIN1	Lesiones de lato grado (HSIL) a las que progresa los pacientes AIN1	High-grade lesions (HSIL) to which AIN1 patients progress	1 = HSIL (AIN2, AIN3, C. IN SITU); 2 = INVASIVE CARCINOMA
+progresiónAIN1aCancerInvasivo			0 = no; 1 = yes
+MesesDiagnósticoTotalViH	Meses desde dx totalVIH	Months since HIV dx total	
+CasoNuveoCancerAno	Caso nuevo de Cancer de ano invasivo durnate el seguimiento	New case of invasive anal cancer during follow-up	0 = no; 1 = yes
+Actitudtereapeuticarecto1	Tratamiento de las lesiones	Treatment of the lesions	0 = FOLLOW-UP; 1 = SURGICAL / ONCOLOGICAL TREATMENT
+imiquimod1	Tratmiento con Imiquimod antes del nuevo caso de HSIL o ASCC	Treatment with imiquimod before the new case of HSIL or ASCC	0 = no; 1 = yes
+Mucosectomía1	Mucosectomía antes del nuevo caso de HSIL o ASCC	Mucosectomy before the new case of HSIL or ASCC	0 = no; 1 = yes
+Imiquimod	RECIBEN imiquimod en cualquier momento del seguimiento	RECEIVE imiquimod at any time during follow-up	0 = no; 1 = yes
+Mucosectomia	Se les realiza mucosectomía a lo largo del seguimiento	Mucosectomy performed on them during follow-up	0 = no; 1 = yes
+Resultadomucosectomia	Bordes libres de la mucosectomía, cirugía limpia	Free margins of the mucosectomy, clean surgery	0 = no; 1 = yes
+Reintervenciónmucosectomia	Necesidad de hacer reintervencion mediante mucosectomía	Need for reintervention by mucosectomy	0 = no; 1 = yes
+Nintervenciones	Numero de veces que se tiene que reintervenir la mucosectomía	Number of times the mucosectomy has to be repeated	
+Cirugiamayor	Cirugia mayor amputación abdominopélvica	Major surgery, abdominoperineal amputation	0 = no; 1 = yes
+QTyQx	Quimioterapia con cirugía	Chemotherapy with surgery	
+QT	Quimioterapia sin cirugia	Chemotherapy without surgery	
+Recidiva	Recidiva de la misma lesión	Recurrence of the same lesion	0 = no; 1 = yes
+Tiemporecidiva	Tiempo en meses que se produce recidiva de la misma lesión escamocelular	Time in months at which recurrence of the same squamous cell lesion occurs	
+NRecidivasAINycarcinoma	Numero de recidivas de AINII;III, Carcinoma	Number of recurrences of AIN II;III, Carcinoma	
+Nuevalesionescamocelular	Aparición de nueva lesión escamcelular diferente a la que tenía	Appearance of a new squamous cell lesion different from the one he had	0 = no; 1 = yes
+Tiempoaparicionuevalesiones	Tiempo en meses hasta la aparición de nueva lesión escamocelular	Time in months until the appearance of a new squamous cell lesion	
+Tiponuevalesionescamocelular	Tipo de nueva lesión escamocelular	Type of new squamous cell lesion	0 = AIN II; 1 = AIN III; 3 = Carcinoma in situ; 4 = Invasive carcinoma; 5 = AIN I
+Otrasneoplasias	Aparición de una neoplasia en recto-sigma-colon	Appearance of a neoplasm in rectum-sigmoid-colon	0 = no; 1 = yes
+Mesesenremision	tiempo en meses en los que se mantiene en remisión libre de lesiones	time in months during which he remains in remission free of lesions	
+ESTADOPACIENTEvivoEXITUS	Si el paciente está vivo o no	Whether the patient is alive or not	0 = deceased; 1 = alive
+Mesesguimientototal	Tiempo en meses desde la 1 rectoscopia hasta el momento del análisis	Time in months from the 1st rectoscopy to the time of the analysis	
+Vacuna	Vacunado	Vaccinated	0 = Placebo; 1 = Vaccine
+DxLAGoCarcinomaenTotal	Paciente diagnosticado de HSIL (AIN II, III, carcimoma in situ antiguo) hast el corte del seguimeinto realizado.	Patient diagnosed with HSIL (AIN II, III, former carcinoma in situ) up to the follow-up cut-off performed.	0 = no; 1 = yes
+Cextramucoso	El paciente ha tenido carcionma extramucoso durante el corte del estudio realizado	The patient has had extramucosal carcinoma during the study cut-off performed	0 = NO; 1 = YES
+Cd4corte	Cd4 en el corte final	CD4 at the final cut-off	
+Cd8corte	CD8 en el corte final	CD8 at the final cut-off	
+Cvcorte	Cv en el corte final	VL at the final cut-off	
+TomaTARcorte	Toma TAR en el corte final	Taking ART at the final cut-off	0 = no; 1 = yes
+FVencorte	FV en momento del corte final	VF at the time of the final cut-off	0 = no; 1 = yes
+NP12mfinal	Número de parejas sexuales 12 mese Ãºltimos	Number of sexual partners last 12 months	
+NPTfinal	NPT AL FINAL DEL SEGUIMIENTO	NTP (number of total partners) AT THE END OF FOLLOW-UP	
+NPTfinalmenosde10	Parejas total final menos de 10	Total partners final fewer than 10	0 = NO; 1 = YES
+NPTfinalde10a49	Parejas total final entre 10 y 49	Total partners final between 10 and 49	0 = NO; 1 = YES
+NPTfinalde50a99	Parejas total final entre 50 y 99	Total partners final between 50 and 99	0 = NO; 1 = YES
+NPTfinalde100a149	Parejas total final entre 100 y 149	Total partners final between 100 and 149	0 = NO; 1 = YES
+NPTfinalde150a199	Parejas total final entre 150 y 199	Total partners final between 150 and 199	0 = NO; 1 = YES
+NPTfinalde200a299	Parejas total final entre 200 y 299	Total partners final between 200 and 299	0 = NO; 1 = YES
+NPTfinalde300a399	Parejas total final entre 300 y 399	Total partners final between 300 and 399	0 = NO; 1 = YES
+NPTfinalde400a499	Parejas total final entre 400 y 499	Total partners final between 400 and 499	0 = NO; 1 = YES
+NPTfinalde500a599	Parejas total final entre 500 y 599	Total partners final between 500 and 599	0 = NO; 1 = YES
+NPTfinalde600a699	Parejas total final entre 600 y 699	Total partners final between 600 and 699	0 = NO; 1 = YES
+NPTfinalde700a799	Parejas total final entre 700 y 799	Total partners final between 700 and 799	0 = NO; 1 = YES
+NPTfinalde800a899	Parejas total final entre 800 y 899	Total partners final between 800 and 899	0 = NO; 1 = YES
+NPTfinalde900a999	Parejas total final entre 900 y 999	Total partners final between 900 and 999	0 = NO; 1 = YES
+NPTfinalde1000a1499	Parejas total finalentre 1000 y 1499	Total partners final between 1000 and 1499	0 = NO; 1 = YES
+NPTfinalde1500a1999	Parejas total final entre 1500 y 1999	Total partners final between 1500 and 1999	0 = NO; 1 = YES
+NPTfinalde2000a2499	Parejas total final entre 2000 y 2499	Total partners final between 2000 and 2499	0 = NO; 1 = YES
+NPTfinalde2500a2999	Parejas total final entre 2500 y 2999	Total partners final between 2500 and 2999	0 = NO; 1 = YES
+NPTfinalde3000a3499	Parejas total final entre 3000 y 3499	Total partners final between 3000 and 3499	0 = NO; 1 = YES
+NPTfinalde3500a3999	Parejas total final entre 3500 y 3999	Total partners final between 3500 and 3999	0 = NO; 1 = YES
+NPTfinaligualomasde4000	Parejas total igual o más de 4000	Total partners equal to or more than 4000	0 = NO; 1 = YES
+Fuma			0 = no; 1 = yes
+PorceCondon			0 = no
+Condon	condon al final del sguimiento	condom at the end of follow-up	0 = no; 1 = yes
+CondilomaF	condilomas presentes al final	condylomas present at the end	0 = no; 1 = yes
+TARe	Si tomó TAR durante el estudio final	Whether he took ART during the study, final	0 = no; 1 = yes
+TiempomesesTARe	Tiempo en meses total que tomÃ³ el TAR durnate los aÃ±os de seguimiento	Total time in months that he took ART during the years of follow-up	
+MesesTAR	Meses de TAR total al final, en esta variable el Tiempo para los que han desarrollado HSIL oCancer es el tiempo hasta ese diagnÃ³stico; para los que no tuveron nunca nada es el tiempo total de TAR en su vida	Total months of ART at the end; in this variable the time for those who have developed HSIL or Cancer is the time up to that diagnosis; for those who never had anything it is the total time on ART in their life	
+AdherenciaTAR	Adherencia al TAR en el estudio al final	ART adherence in the study at the end	
+Fracasovirolevolutivo	Si durante el estudio tuvo fracaso virológico al final	Whether during the study he had virological failure, at the end	0 = no; 1 = yes
+NdefracasoviroEvolu			
+CambiosdeTARe	Si hizo cambio de ARVs durnate el estudio al final	Whether he changed ARVs during the study, at the end	0 = no; 1 = yes
+ndecambiosTAR	Nº de TAR que recibió el paciente durante el estudio al final	No. of ART regimens the patient received during the study at the end	
+MotivoscambioTARe	Motivos por los que se cambiar el TAR	Reasons for which ART is changed	0 = CNS effects; 1 = digestive intolerance; 2 = simplification; 3 = virological failure; 4 = other
+ITIANE	TAR que llevaba Análogos	ART that included analogues	
+ITINANE	TAR no analogos	ART non-analogues	0 = no; 1 = yes
+IPE	IPs	PIs	0 = no; 1 = yes
+InhbidoresintegrasaE	Inhibidores integrasa	Integrase inhibitors	0 = no; 1 = yes
+EvoluciónVPH	Evolución VPH	HPV course	
+Serotipobajogradofinal	Serotipo de bajo grado final	Low-grade serotype final	0 = no; 1 = yes
+Serotipoaltogradofinal	Serotipo de alto grado final	High-grade serotype final	0 = no; 1 = yes
+Serotipomixtofinal	Serotipo mixto final	Mixed serotype final	0 = no; 1 = yes
+NVPHbajogradofinal	N serotipos bajo grado final	N low-grade serotypes final	
+NVPHaltogradofinal	N serotipos alto grado final	N high-grade serotypes final	
+AdquisiciónnuevoVPHaRfinal	Adquisición de VPH ONCOGÉNICOS, que aumenten el numero de VPH.AR	Acquisition of ONCOGENIC HPV, increasing the number of HR-HPV	0 = no; 1 = yes
+AclaramientoVPHaRfinal	Al final del seguimiento hay aclaramiento DE VPH ONCOGÉNICOS, no queda ni uno	At the end of follow-up there is clearance OF ONCOGENIC HPV, not a single one remains	0 = no; 1 = yes
+NVPHtotalesfinal	N serotipos final	N serotypes final	
+Serotipo6final			0 = no; 1 = yes
+Serotipo11final			0 = no; 1 = yes
+Seotipo12final			0 = no; 1 = yes
+Serotipo16final			0 = no; 1 = yes
+Serotipo18final			0 = no; 1 = yes
+Serotipo26final			0 = no; 1 = yes
+Serotipo31final			0 = NO; 1 = YES
+Serotipo33final			0 = NO; 1 = YES
+Serotipo35final			0 = NO; 1 = YES
+Serotipo39final			0 = NO; 1 = YES
+Serotipo42final			0 = NO; 1 = YES
+Serotipo43final			0 = no; 1 = yes
+Serotipo45final			0 = NO; 1 = YES
+Serotipo48final			0 = NO; 1 = YES
+Serotipo51final			0 = NO; 1 = YES
+Serotipo52final			0 = no; 1 = yes
+Serotipo53final			0 = NO; 1 = YES
+Serotipo54final			0 = NO; 1 = YES
+Serotipo55final			0 = NO; 1 = YES
+Serotipo56final			0 = NO; 1 = YES
+Serotipo58final			0 = no; 1 = yes
+Serotipo59final			0 = no; 1 = yes
+Serotipo61final			0 = no; 1 = yes
+Serotipo62final			0 = no; 1 = yes
+Serotipo64final			0 = no; 1 = yes
+Serotipo66final			0 = no; 1 = yes
+Srrotipo67final			0 = no; 1 = yes
+Serotipo68final			0 = no; 1 = yes
+Serotipo69final			0 = no; 1 = yes
+Serotipo70final			0 = no; 1 = yes
+Serotipo71final			0 = no; 1 = yes
+Serotipo72final			0 = no; 1 = yes
+Serotipo73final			0 = no; 1 = yes
+Serotipo81final			0 = no; 1 = yes
+Serotipo82final			0 = no; 1 = yes
+Serotipo83final			0 = no; 1 = yes
+Serotipo84final			0 = no; 1 = yes
+SerotipoCP6108final			0 = no; 1 = yes

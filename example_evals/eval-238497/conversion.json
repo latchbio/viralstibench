@@ -1,0 +1,77 @@
+{
+  "converter": {
+    "name": "harbr",
+    "version": "0.1.1"
+  },
+  "created_at": "2026-12-18T16:55:06.423067+00:00",
+  "environment": {
+    "docker_image": "public.ecr.aws/p5z7v3z8/ddf842/4c40e22618:surveillancebench_env_v1-tree-2456750359b1",
+    "sandbox_hash": "latest",
+    "sandbox_name": "surveillancebench_env_v1",
+    "source_dir": null,
+    "strategy": "docker_image"
+  },
+  "grader": {
+    "any_of_graders": [],
+    "configuration": {
+      "graders": [
+        {
+          "config": {
+            "ground_truth": {
+              "first_day": 356
+            },
+            "ranges": {
+              "first_day": {
+                "max": 356.5,
+                "min": 355.5
+              }
+            }
+          },
+          "type": "numeric_range"
+        }
+      ]
+    },
+    "package": "latch-eval-tools",
+    "package_version": "0.4.61",
+    "wheel": {
+      "path": "tests/wheels/latch_eval_tools-0.4.61-py3-none-any.whl",
+      "sha256": "a52d05bed13bc2ce39830fab9756e8145c8b7cdd4d0bfc694c279abb65b71eb0"
+    }
+  },
+  "options": {
+    "docker_image": "public.ecr.aws/p5z7v3z8/ddf842/4c40e22618:surveillancebench_env_v1-tree-2456750359b1",
+    "egress_mode": "harbor-allowlist",
+    "prefer_source_sandbox": false,
+    "sandbox_hash": "latest",
+    "sandbox_name": "surveillancebench_env_v1"
+  },
+  "schema_version": 1,
+  "source": {
+    "data_nodes": [
+      "latch://347417710.node",
+      "latch://347417713.node",
+      "latch://347417714.node",
+      "latch://347417716.node"
+    ],
+    "domain_display_name": "stibench",
+    "domain_id": 1017,
+    "eval_id": 238497,
+    "eval_version_id": 706426,
+    "path": null,
+    "run_resources": {
+      "cpu": 6,
+      "memory_gib": 34
+    },
+    "run_sandbox": {
+      "sandbox_hash": "latest",
+      "sandbox_name": "surveillancebench_env_v1"
+    },
+    "task_id": "mpox_clade_i_genomes_lineage_l1_first_sampled_day",
+    "type": "eval_version"
+  },
+  "task": {
+    "name": "latchbio/eval-238497",
+    "schema_version": "1.4",
+    "version": "706426-build-65ca8593-37d2-5997-b62e-ae7f0e17ef95"
+  }
+}
